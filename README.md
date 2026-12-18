@@ -18,9 +18,6 @@ web     : react  node  express  django  flask  odoo  sass
 data    : mongodb  postgresql
 tools   : git  linux  vim  docker  postman  figma
 
-duncan@duniverse:~$ ls ~/projects
-hifix_technologies/   duniversetrading/   dotfiles/
-
 duncan@duniverse:~$ cat fun_fact.txt
 I love to read 📚
 ```
@@ -29,8 +26,6 @@ I love to read 📚
 
 | Project | What it is |
 | --- | --- |
-| **hifix_technologies** 🔒 | Custom Odoo 19 modules running a Nairobi TV repair workshop: repair jobs, spare parts, warranties, staff pay and director reports |
-| **duniversetrading** 🔒 | Trading journal for Forex, index and commodity traders, with trade metrics and mindset analytics (React, Express, MongoDB) |
 | [**dotfiles**](https://github.com/dunivers3/dotfiles) | My vim, shell and Linux setup |
 
 ### 📫 Reach me
