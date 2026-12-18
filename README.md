@@ -27,7 +27,7 @@ I love to read 📚
 | Project | What it is |
 | --- | --- |
 | **dalberg** | Zyndua Africa project for Dalberg Research |
-| **spez-catering** | Zyndua Africa project |
+| **spez-catering** | Zyndua Africa project for Spez Catering |
 | [**dotfiles**](https://github.com/dunivers3/dotfiles) | My vim, shell and Linux setup |
 
 ### 📫 Reach me
