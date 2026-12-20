@@ -1,5 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="190" viewBox="0 0 400 190" role="img" aria-label="top languages">
   <rect x="0.5" y="0.5" width="399" height="189" rx="6" fill="#0d1117" stroke="#30363d"/>
   <text x="20" y="32" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="600" fill="#3FB950">top languages</text>
-  <text x="20" y="64" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" fill="#8b949e">waiting for the first update…</text>
+  <clipPath id="bar"><rect x="20" y="50" width="360" height="10" rx="5"/></clipPath>
+  <g clip-path="url(#bar)">
+  <rect x="20.00" y="50" width="175.88" height="10" fill="#e34c26"/>
+  <rect x="195.88" y="50" width="82.26" height="10" fill="#663399"/>
+  <rect x="278.15" y="50" width="64.76" height="10" fill="#f1e05a"/>
+  <rect x="342.91" y="50" width="37.06" height="10" fill="#c6538c"/>
+  <rect x="379.97" y="50" width="0.03" height="10" fill="#8b949e"/>
+  </g>
+  <circle cx="25" cy="82" r="5" fill="#e34c26"/>
+  <text x="36" y="86" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">HTML <tspan fill="#8b949e">48.9%</tspan></text>
+  <circle cx="215" cy="82" r="5" fill="#663399"/>
+  <text x="226" y="86" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">CSS <tspan fill="#8b949e">22.9%</tspan></text>
+  <circle cx="25" cy="106" r="5" fill="#f1e05a"/>
+  <text x="36" y="110" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">18.0%</tspan></text>
+  <circle cx="215" cy="106" r="5" fill="#c6538c"/>
+  <text x="226" y="110" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">SCSS <tspan fill="#8b949e">10.3%</tspan></text>
+  <circle cx="25" cy="130" r="5" fill="#8b949e"/>
+  <text x="36" y="134" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">Procfile <tspan fill="#8b949e">0.0%</tspan></text>
 </svg>
