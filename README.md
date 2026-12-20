@@ -34,7 +34,7 @@ I love to read 📚
 | --- | --- |
 | **dalberg** | Zyndua Africa project for Dalberg Research |
 | **spez-catering** | Zyndua Africa project for Spez Catering |
-| [**kahuna-eCommerce**](https://github.com/dunivers3/kahuna-eCommerce) | HTML project |
+| **duniversetrading** 🔒 | Trading journal for Forex, index and commodity traders (React, Express, MongoDB) |
 <!-- FEATURED:END -->
 
 ### 📫 Reach me
