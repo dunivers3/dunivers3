@@ -22,13 +22,20 @@ duncan@duniverse:~$ cat fun_fact.txt
 I love to read 📚
 ```
 
+<p align="center">
+  <img src="assets/stats.svg" alt="GitHub stats: commits, repositories and last activity" width="400" />
+  <img src="assets/languages.svg" alt="Top languages across my repositories" width="400" />
+</p>
+
 ### 📂 Featured projects
 
+<!-- FEATURED:START -->
 | Project | What it is |
 | --- | --- |
 | **dalberg** | Zyndua Africa project for Dalberg Research |
 | **spez-catering** | Zyndua Africa project for Spez Catering |
-| [**dotfiles**](https://github.com/dunivers3/dotfiles) | My vim, shell and Linux setup |
+| _filled in automatically_ | Repo with the most commits |
+<!-- FEATURED:END -->
 
 ### 📫 Reach me
 

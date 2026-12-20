@@ -1,0 +1,19 @@
+{
+  "user": "dunivers3",
+  "featured": {
+    "fixed": [
+      { "name": "dalberg", "description": "Zyndua Africa project for Dalberg Research" },
+      { "name": "spez-catering", "description": "Zyndua Africa project for Spez Catering" }
+    ],
+    "autoCount": 1,
+    "exclude": ["dunivers3"]
+  },
+  "descriptions": {
+    "hifix_technologies": "Custom Odoo 19 modules running a Nairobi TV repair workshop",
+    "duniversetrading": "Trading journal for Forex, index and commodity traders (React, Express, MongoDB)"
+  },
+  "languages": {
+    "top": 6,
+    "ignore": []
+  }
+}
