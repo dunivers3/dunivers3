@@ -3,26 +3,26 @@
   <text x="20" y="32" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="600" fill="#3FB950">top languages</text>
   <clipPath id="bar"><rect x="20" y="50" width="360" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-  <rect x="20.00" y="50" width="198.69" height="10" fill="#f1e05a"/>
-  <rect x="218.69" y="50" width="47.61" height="10" fill="#3178c6"/>
-  <rect x="266.30" y="50" width="46.56" height="10" fill="#3572A5"/>
-  <rect x="312.87" y="50" width="34.53" height="10" fill="#663399"/>
-  <rect x="347.40" y="50" width="14.15" height="10" fill="#89e051"/>
-  <rect x="361.55" y="50" width="9.68" height="10" fill="#e34c26"/>
-  <rect x="371.22" y="50" width="8.78" height="10" fill="#8b949e"/>
+  <rect x="20.00" y="50" width="196.76" height="10" fill="#f1e05a"/>
+  <rect x="216.76" y="50" width="46.69" height="10" fill="#3572A5"/>
+  <rect x="263.45" y="50" width="46.39" height="10" fill="#3178c6"/>
+  <rect x="309.84" y="50" width="34.16" height="10" fill="#663399"/>
+  <rect x="344.00" y="50" width="13.96" height="10" fill="#89e051"/>
+  <rect x="357.97" y="50" width="10.87" height="10" fill="#e34c26"/>
+  <rect x="368.83" y="50" width="11.17" height="10" fill="#8b949e"/>
   </g>
   <circle cx="25" cy="82" r="5" fill="#f1e05a"/>
-  <text x="36" y="86" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">55.2%</tspan></text>
-  <circle cx="215" cy="82" r="5" fill="#3178c6"/>
-  <text x="226" y="86" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">13.2%</tspan></text>
-  <circle cx="25" cy="106" r="5" fill="#3572A5"/>
-  <text x="36" y="110" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">Python <tspan fill="#8b949e">12.9%</tspan></text>
+  <text x="36" y="86" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">54.7%</tspan></text>
+  <circle cx="215" cy="82" r="5" fill="#3572A5"/>
+  <text x="226" y="86" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">Python <tspan fill="#8b949e">13.0%</tspan></text>
+  <circle cx="25" cy="106" r="5" fill="#3178c6"/>
+  <text x="36" y="110" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">12.9%</tspan></text>
   <circle cx="215" cy="106" r="5" fill="#663399"/>
-  <text x="226" y="110" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">CSS <tspan fill="#8b949e">9.6%</tspan></text>
+  <text x="226" y="110" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">CSS <tspan fill="#8b949e">9.5%</tspan></text>
   <circle cx="25" cy="130" r="5" fill="#89e051"/>
   <text x="36" y="134" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">Shell <tspan fill="#8b949e">3.9%</tspan></text>
   <circle cx="215" cy="130" r="5" fill="#e34c26"/>
-  <text x="226" y="134" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">HTML <tspan fill="#8b949e">2.7%</tspan></text>
+  <text x="226" y="134" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">HTML <tspan fill="#8b949e">3.0%</tspan></text>
   <circle cx="25" cy="154" r="5" fill="#8b949e"/>
-  <text x="36" y="158" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">Other <tspan fill="#8b949e">2.4%</tspan></text>
+  <text x="36" y="158" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">Other <tspan fill="#8b949e">3.1%</tspan></text>
 </svg>
