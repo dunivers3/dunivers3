@@ -3,24 +3,24 @@
   <text x="20" y="32" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="14" font-weight="600" fill="#3FB950">top languages</text>
   <clipPath id="bar"><rect x="20" y="50" width="360" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-  <rect x="20.00" y="50" width="201.17" height="10" fill="#f1e05a"/>
-  <rect x="221.17" y="50" width="43.18" height="10" fill="#3572A5"/>
-  <rect x="264.35" y="50" width="42.11" height="10" fill="#3178c6"/>
-  <rect x="306.46" y="50" width="38.05" height="10" fill="#663399"/>
-  <rect x="344.51" y="50" width="13.42" height="10" fill="#e34c26"/>
-  <rect x="357.93" y="50" width="12.41" height="10" fill="#89e051"/>
-  <rect x="370.34" y="50" width="9.66" height="10" fill="#8b949e"/>
+  <rect x="20.00" y="50" width="200.47" height="10" fill="#f1e05a"/>
+  <rect x="220.47" y="50" width="43.26" height="10" fill="#3178c6"/>
+  <rect x="263.73" y="50" width="42.69" height="10" fill="#3572A5"/>
+  <rect x="306.42" y="50" width="37.50" height="10" fill="#663399"/>
+  <rect x="343.92" y="50" width="13.99" height="10" fill="#e34c26"/>
+  <rect x="357.91" y="50" width="12.23" height="10" fill="#89e051"/>
+  <rect x="370.14" y="50" width="9.86" height="10" fill="#8b949e"/>
   </g>
   <circle cx="25" cy="82" r="5" fill="#f1e05a"/>
-  <text x="36" y="86" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">55.9%</tspan></text>
-  <circle cx="215" cy="82" r="5" fill="#3572A5"/>
-  <text x="226" y="86" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">Python <tspan fill="#8b949e">12.0%</tspan></text>
-  <circle cx="25" cy="106" r="5" fill="#3178c6"/>
-  <text x="36" y="110" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">11.7%</tspan></text>
+  <text x="36" y="86" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">JavaScript <tspan fill="#8b949e">55.7%</tspan></text>
+  <circle cx="215" cy="82" r="5" fill="#3178c6"/>
+  <text x="226" y="86" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">TypeScript <tspan fill="#8b949e">12.0%</tspan></text>
+  <circle cx="25" cy="106" r="5" fill="#3572A5"/>
+  <text x="36" y="110" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">Python <tspan fill="#8b949e">11.9%</tspan></text>
   <circle cx="215" cy="106" r="5" fill="#663399"/>
-  <text x="226" y="110" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">CSS <tspan fill="#8b949e">10.6%</tspan></text>
+  <text x="226" y="110" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">CSS <tspan fill="#8b949e">10.4%</tspan></text>
   <circle cx="25" cy="130" r="5" fill="#e34c26"/>
-  <text x="36" y="134" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">HTML <tspan fill="#8b949e">3.7%</tspan></text>
+  <text x="36" y="134" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">HTML <tspan fill="#8b949e">3.9%</tspan></text>
   <circle cx="215" cy="130" r="5" fill="#89e051"/>
   <text x="226" y="134" font-family="'JetBrains Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="12" fill="#c9d1d9">Shell <tspan fill="#8b949e">3.4%</tspan></text>
   <circle cx="25" cy="154" r="5" fill="#8b949e"/>
